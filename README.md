@@ -1,2 +1,1 @@
-# emberrewind-site
-Ember Rewind website, a brand of SolverG Cleaning Services LLC
+Ember Rewind website (privacy, support and game pages). Published with GitHub Pages.
